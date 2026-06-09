@@ -1,0 +1,13 @@
+C:\Users\Pratik\Documents\ML PROJECT__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+models/*.joblib
+models/*.json
+reports/*.csv
+reports/*.png
+reports/*.log
+data/*.csv
+!data/README.md
